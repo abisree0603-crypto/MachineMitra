@@ -1,0 +1,40 @@
+# Arduino IDE
+*.elf
+*.hex
+*.bin
+*.map
+
+# Compiled files
+build/
+dist/
+*.o
+*.a
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+~$*
